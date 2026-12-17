@@ -1,8 +1,8 @@
 {
-  "generated_at": "2026-12-17T13:21:58.205003+00:00",
+  "generated_at": "2026-12-17T13:23:42.267973+00:00",
   "source_index": "https://science.nasa.gov/wp-sitemap.xml",
   "content_sub_sitemaps_fetched": 70,
-  "total_urls": 118648,
+  "total_urls": 118647,
   "total_shards": 18,
   "post_types": {
     "exoplanet": 6477,
@@ -13,7 +13,7 @@
     "nasa-blog": 3870,
     "page": 5,
     "people": 794,
-    "post": 64454,
+    "post": 64453,
     "reference": 5,
     "resource": 16177,
     "sciact-team": 61,
@@ -73,8 +73,8 @@
       "rel_path": "sitemaps/science_earth_part1.xml",
       "gh_pages_url": "https://oht8woowi8yait9n.github.io/science-nasa-gov/sitemaps/science_earth_part1.xml",
       "raw_github_url": "https://raw.githubusercontent.com/Oht8wooWi8yait9n/science-nasa-gov/main/sitemaps/science_earth_part1.xml",
-      "url_count": 8325,
-      "lastmod": "2026-12-17"
+      "url_count": 8324,
+      "lastmod": "2026-12-16"
     },
     {
       "bucket": "earth",
