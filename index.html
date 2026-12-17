@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>NASA Science (science.nasa.gov) Onyx Sitemap Hub</title>
+  <style>
+    :root { --bg:#0b1120; --card:#1e293b; --alt:#0f172a; --border:#334155; --text:#f8fafc; --muted:#94a3b8; --accent:#38bdf8; }
+    * { box-sizing:border-box; }
+    body { margin:0; font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,sans-serif; background:var(--bg); color:var(--text); line-height:1.6; }
+    .container { max-width:1140px; margin:0 auto; padding:28px 20px 60px; }
+    a { color:var(--accent); text-decoration:none; } a:hover { text-decoration:underline; }
+    h1 { margin:0 0 8px; font-size:1.8rem; color:#fff; }
+    h2 { margin:0 0 12px; font-size:1.2rem; color:#e2e8f0; border-bottom:1px solid var(--border); padding-bottom:8px; }
+    .meta { color:var(--muted); margin-bottom:18px; }
+    .card { background:var(--card); border:1px solid var(--border); border-radius:10px; padding:20px 22px; margin-bottom:18px; }
+    .stats { display:grid; grid-template-columns:repeat(auto-fit,minmax(190px,1fr)); gap:12px; margin:16px 0 22px; }
+    .stat { background:var(--alt); border:1px solid var(--border); border-radius:8px; padding:14px 16px; }
+    .stat .n { font-size:1.55rem; font-weight:700; color:#fff; } .stat .l { font-size:0.84rem; color:var(--muted); }
+    .badges { display:flex; flex-wrap:wrap; gap:8px; margin-top:10px; }
+    .badge { background:var(--alt); border:1px solid var(--border); border-radius:999px; padding:3px 10px; font-size:0.8rem; }
+    table { width:100%; border-collapse:collapse; font-size:0.9rem; }
+    th, td { text-align:left; padding:10px; border-bottom:1px solid var(--border); vertical-align:top; }
+    th { color:var(--muted); font-weight:600; }
+    code { background:var(--alt); padding:2px 6px; border-radius:4px; font-size:0.84rem; color:#7dd3fc; }
+    .small { font-size:0.83rem; color:var(--muted); margin-top:2px; }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <h1>NASA Science (science.nasa.gov) — Onyx Sitemap Hub</h1>
+    <div class="meta">
+      Clean, flat <code>&lt;urlset&gt;</code> XML sitemaps dynamically aggregated from
+      <a href="https://science.nasa.gov/wp-sitemap.xml">science.nasa.gov/wp-sitemap.xml</a>, filtered to exclude taxonomy archives,
+      ephemeral event stubs, and image-only galleries, and partitioned via deterministic SHA-256 hash-sharding
+      (&lt;10,000 URLs per shard) for fast, timeout-free Onyx Web Connector indexing and pruning.
+    </div>
+
+    <div class="stats">
+      <div class="stat"><div class="n">118,648</div><div class="l">Total Curated Content URLs</div></div>
+      <div class="stat"><div class="n">18</div><div class="l">Flat &lt;10k Onyx Sitemaps</div></div>
+      <div class="stat"><div class="n">8,450</div><div class="l">Largest Single Shard</div></div>
+      <div class="stat"><div class="n">100%</div><div class="l">Direct Live science.nasa.gov URLs</div></div>
+    </div>
+
+    <div class='card'><h2>Tier 1 — Core Science &amp; Missions (41,249 URLs across 6 shards)</h2><table><thead><tr><th>Sitemap Shard</th><th style='width:95px;'>URLs</th><th style='width:110px;'>Latest Mod</th><th style='width:310px;'>Flat XML Sitemap</th></tr></thead><tbody><tr><td><strong>NASA Science Topics &amp; Programs</strong><div class='small'>Core SMD division, program, mission science, Astrophysics, Heliophysics, Planetary Science, Earth Science, and Biological &amp; Physical Sciences topic hubs.</div></td><td><strong>6,444</strong></td><td>2026-12-17</td><td><a href='sitemaps/science_topics.xml'><code>sitemaps/science_topics.xml</code></a></td></tr><tr><td><strong>Missions, Scientists, Reference &amp; Learning</strong><div class='small'>All NASA Science mission pages (/mission/*), scientist profiles (/people/*), OSDR/science references, HEAT resources, Science Activation teams, and feature guides.</div></td><td><strong>3,386</strong></td><td>2026-12-16</td><td><a href='sitemaps/science_missions_people_learn.xml'><code>sitemaps/science_missions_people_learn.xml</code></a></td></tr><tr><td><strong>Mission Articles, Research News &amp; Science Blogs (Part 1 of 2)</strong><div class='small'>Substantive science articles across /missions/, /science-research/, /solar-system/, /universe/, /open-science/, /blog/, and /blogs/ (excluding Photojournal, SVS, and Earth Observatory).</div></td><td><strong>7,302</strong></td><td>2026-12-17</td><td><a href='sitemaps/science_articles_blogs_part1.xml'><code>sitemaps/science_articles_blogs_part1.xml</code></a></td></tr><tr><td><strong>Mission Articles, Research News &amp; Science Blogs (Part 2 of 2)</strong><div class='small'>Substantive science articles across /missions/, /science-research/, /solar-system/, /universe/, /open-science/, /blog/, and /blogs/ (excluding Photojournal, SVS, and Earth Observatory).</div></td><td><strong>7,342</strong></td><td>2026-12-16</td><td><a href='sitemaps/science_articles_blogs_part2.xml'><code>sitemaps/science_articles_blogs_part2.xml</code></a></td></tr><tr><td><strong>Earth Science &amp; Earth Observatory Articles (Part 1 of 2)</strong><div class='small'>All /earth/ science reports, Earth Observatory stories, climate, atmosphere, cryosphere, and remote-sensing articles.</div></td><td><strong>8,325</strong></td><td>2026-12-17</td><td><a href='sitemaps/science_earth_part1.xml'><code>sitemaps/science_earth_part1.xml</code></a></td></tr><tr><td><strong>Earth Science &amp; Earth Observatory Articles (Part 2 of 2)</strong><div class='small'>All /earth/ science reports, Earth Observatory stories, climate, atmosphere, cryosphere, and remote-sensing articles.</div></td><td><strong>8,450</strong></td><td>2026-12-16</td><td><a href='sitemaps/science_earth_part2.xml'><code>sitemaps/science_earth_part2.xml</code></a></td></tr></tbody></table></div><div class='card'><h2>Tier 2 — Specialized Catalogs &amp; Media (77,399 URLs across 12 shards)</h2><table><thead><tr><th>Sitemap Shard</th><th style='width:95px;'>URLs</th><th style='width:110px;'>Latest Mod</th><th style='width:310px;'>Flat XML Sitemap</th></tr></thead><tbody><tr><td><strong>NASA Exoplanet Catalog</strong><div class='small'>Complete catalog of confirmed exoplanets (/exoplanet-catalog/*).</div></td><td><strong>6,477</strong></td><td>2026-12-12</td><td><a href='sitemaps/science_exoplanets.xml'><code>sitemaps/science_exoplanets.xml</code></a></td></tr><tr><td><strong>Science Multimedia &amp; Briefing Resources (Part 1 of 2)</strong><div class='small'>Curated /resource/ pages covering planetary, lunar, solar, astrophysics, and Earth data resources.</div></td><td><strong>8,131</strong></td><td>2026-12-11</td><td><a href='sitemaps/science_resources_part1.xml'><code>sitemaps/science_resources_part1.xml</code></a></td></tr><tr><td><strong>Science Multimedia &amp; Briefing Resources (Part 2 of 2)</strong><div class='small'>Curated /resource/ pages covering planetary, lunar, solar, astrophysics, and Earth data resources.</div></td><td><strong>8,046</strong></td><td>2026-12-09</td><td><a href='sitemaps/science_resources_part2.xml'><code>sitemaps/science_resources_part2.xml</code></a></td></tr><tr><td><strong>Scientific Visualization Studio (SVS) (Part 1 of 2)</strong><div class='small'>NASA GSFC Scientific Visualization Studio data visualization and simulation pages (/svs/*).</div></td><td><strong>5,183</strong></td><td>2026-12-16</td><td><a href='sitemaps/science_svs_part1.xml'><code>sitemaps/science_svs_part1.xml</code></a></td></tr><tr><td><strong>Scientific Visualization Studio (SVS) (Part 2 of 2)</strong><div class='small'>NASA GSFC Scientific Visualization Studio data visualization and simulation pages (/svs/*).</div></td><td><strong>5,137</strong></td><td>2026-12-16</td><td><a href='sitemaps/science_svs_part2.xml'><code>sitemaps/science_svs_part2.xml</code></a></td></tr><tr><td><strong>JPL Photojournal Archive (Part 1 of 4)</strong><div class='small'>Planetary &amp; space mission Photojournal image briefings (/photojournal/*).</div></td><td><strong>6,550</strong></td><td>2026-12-08</td><td><a href='sitemaps/science_photojournal_part1.xml'><code>sitemaps/science_photojournal_part1.xml</code></a></td></tr><tr><td><strong>JPL Photojournal Archive (Part 2 of 4)</strong><div class='small'>Planetary &amp; space mission Photojournal image briefings (/photojournal/*).</div></td><td><strong>6,638</strong></td><td>2026-12-11</td><td><a href='sitemaps/science_photojournal_part2.xml'><code>sitemaps/science_photojournal_part2.xml</code></a></td></tr><tr><td><strong>JPL Photojournal Archive (Part 3 of 4)</strong><div class='small'>Planetary &amp; space mission Photojournal image briefings (/photojournal/*).</div></td><td><strong>6,761</strong></td><td>2026-12-11</td><td><a href='sitemaps/science_photojournal_part3.xml'><code>sitemaps/science_photojournal_part3.xml</code></a></td></tr><tr><td><strong>JPL Photojournal Archive (Part 4 of 4)</strong><div class='small'>Planetary &amp; space mission Photojournal image briefings (/photojournal/*).</div></td><td><strong>6,636</strong></td><td>2026-11-20</td><td><a href='sitemaps/science_photojournal_part4.xml'><code>sitemaps/science_photojournal_part4.xml</code></a></td></tr><tr><td><strong>Image Articles &amp; Media Assets (Part 1 of 3)</strong><div class='small'>APOD / Hubble / mission image articles (/image-article/*) and STMA media asset pages (/asset/*).</div></td><td><strong>6,033</strong></td><td>2026-12-17</td><td><a href='sitemaps/science_images_assets_part1.xml'><code>sitemaps/science_images_assets_part1.xml</code></a></td></tr><tr><td><strong>Image Articles &amp; Media Assets (Part 2 of 3)</strong><div class='small'>APOD / Hubble / mission image articles (/image-article/*) and STMA media asset pages (/asset/*).</div></td><td><strong>5,957</strong></td><td>2026-12-15</td><td><a href='sitemaps/science_images_assets_part2.xml'><code>sitemaps/science_images_assets_part2.xml</code></a></td></tr><tr><td><strong>Image Articles &amp; Media Assets (Part 3 of 3)</strong><div class='small'>APOD / Hubble / mission image articles (/image-article/*) and STMA media asset pages (/asset/*).</div></td><td><strong>5,850</strong></td><td>2026-12-15</td><td><a href='sitemaps/science_images_assets_part3.xml'><code>sitemaps/science_images_assets_part3.xml</code></a></td></tr></tbody></table></div>
+
+    <div class="card">
+      <h2>Source WordPress Content Type Breakdown</h2>
+      <div class="badges"><span class='badge'>post: 64,454</span><span class='badge'>resource: 16,177</span><span class='badge'>image-article: 11,513</span><span class='badge'>exoplanet: 6,477</span><span class='badge'>topic: 6,444</span><span class='badge'>stma: 6,327</span><span class='badge'>nasa-blog: 3,870</span><span class='badge'>mission: 2,028</span><span class='badge'>people: 794</span><span class='badge'>heat: 490</span><span class='badge'>sciact-team: 61</span><span class='badge'>page: 5</span><span class='badge'>reference: 5</span><span class='badge'>feature: 3</span></div>
+      <p class="small" style="margin-top:14px;">
+        Complete compressed archives: <a href="science_all_sitemap.xml.gz"><code>science_all_sitemap.xml.gz</code></a> &bull;
+        <a href="science_all_urls.txt.gz"><code>science_all_urls.txt.gz</code></a> &bull;
+        <a href="sitemap_index.xml"><code>sitemap_index.xml</code></a> &bull;
+        <a href="science_catalog.json"><code>science_catalog.json</code></a>
+      </p>
+    </div>
+  </div>
+</body>
+</html>

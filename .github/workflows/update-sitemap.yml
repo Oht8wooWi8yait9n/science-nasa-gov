@@ -1,0 +1,55 @@
+name: Update NASA Science (science.nasa.gov) Sitemaps
+
+on:
+  schedule:
+    # Run weekly on Sunday at 00:00 UTC (aligned with all other weekly sitemap workflows)
+    - cron: '0 0 * * 0'
+  workflow_dispatch:
+
+permissions:
+  contents: write
+  pages: write
+  id-token: write
+
+concurrency:
+  group: "pages"
+  cancel-in-progress: false
+
+jobs:
+  harvest-and-deploy:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+
+      - name: Install dependencies
+        run: |
+          pip install -r requirements.txt
+
+      - name: Harvest science.nasa.gov sitemaps and generate Onyx <10k shards
+        run: |
+          python3 generate_science_sitemap.py
+
+      - name: Commit and push changes (Zero-Churn Check)
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "github-actions[bot]@users.noreply.github.com"
+          git add -A
+          if git diff --staged --quiet; then
+            DAYS_SINCE_COMMIT=$(( ($(date +%s) - $(git log -1 --format=%ct)) / 86400 ))
+            if [ "$DAYS_SINCE_COMMIT" -ge 45 ]; then
+              echo "No sitemap changes, but last commit was ${DAYS_SINCE_COMMIT} days ago (>= 45d). Pushing empty keepalive commit."
+              git commit --allow-empty -m "chore(ci): 45-day keepalive to prevent GitHub Actions 60-day schedule auto-disable [skip ci]"
+              git push
+            else
+              echo "No changes detected in science.nasa.gov sitemaps (zero-churn verified, last commit ${DAYS_SINCE_COMMIT}d ago)."
+            fi
+          else
+            git commit -m "chore(science): automated NASA Science (science.nasa.gov) sitemap update [skip ci]"
+            git push
+          fi
