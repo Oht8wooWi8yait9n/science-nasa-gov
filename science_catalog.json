@@ -1,24 +1,24 @@
 {
-  "generated_at": "2026-12-17T13:23:42.267973+00:00",
+  "generated_at": "2026-12-20T03:59:45.228230+00:00",
   "source_index": "https://science.nasa.gov/wp-sitemap.xml",
   "content_sub_sitemaps_fetched": 70,
-  "total_urls": 118647,
+  "total_urls": 118663,
   "total_shards": 18,
   "post_types": {
-    "exoplanet": 6477,
+    "exoplanet": 6488,
     "feature": 3,
     "heat": 490,
-    "image-article": 11513,
+    "image-article": 11515,
     "mission": 2028,
-    "nasa-blog": 3870,
+    "nasa-blog": 3871,
     "page": 5,
     "people": 794,
-    "post": 64453,
+    "post": 64458,
     "reference": 5,
     "resource": 16177,
-    "sciact-team": 61,
-    "stma": 6327,
-    "topic": 6444
+    "sciact-team": 62,
+    "stma": 6330,
+    "topic": 6437
   },
   "shards": [
     {
@@ -29,8 +29,8 @@
       "rel_path": "sitemaps/science_topics.xml",
       "gh_pages_url": "https://oht8woowi8yait9n.github.io/science-nasa-gov/sitemaps/science_topics.xml",
       "raw_github_url": "https://raw.githubusercontent.com/Oht8wooWi8yait9n/science-nasa-gov/main/sitemaps/science_topics.xml",
-      "url_count": 6444,
-      "lastmod": "2026-12-17"
+      "url_count": 6437,
+      "lastmod": "2026-12-20"
     },
     {
       "bucket": "missions_people_learn",
@@ -40,8 +40,8 @@
       "rel_path": "sitemaps/science_missions_people_learn.xml",
       "gh_pages_url": "https://oht8woowi8yait9n.github.io/science-nasa-gov/sitemaps/science_missions_people_learn.xml",
       "raw_github_url": "https://raw.githubusercontent.com/Oht8wooWi8yait9n/science-nasa-gov/main/sitemaps/science_missions_people_learn.xml",
-      "url_count": 3386,
-      "lastmod": "2026-12-16"
+      "url_count": 3387,
+      "lastmod": "2026-12-18"
     },
     {
       "bucket": "articles_blogs",
@@ -51,8 +51,8 @@
       "rel_path": "sitemaps/science_articles_blogs_part1.xml",
       "gh_pages_url": "https://oht8woowi8yait9n.github.io/science-nasa-gov/sitemaps/science_articles_blogs_part1.xml",
       "raw_github_url": "https://raw.githubusercontent.com/Oht8wooWi8yait9n/science-nasa-gov/main/sitemaps/science_articles_blogs_part1.xml",
-      "url_count": 7302,
-      "lastmod": "2026-12-17"
+      "url_count": 7303,
+      "lastmod": "2026-12-18"
     },
     {
       "bucket": "articles_blogs",
@@ -62,8 +62,8 @@
       "rel_path": "sitemaps/science_articles_blogs_part2.xml",
       "gh_pages_url": "https://oht8woowi8yait9n.github.io/science-nasa-gov/sitemaps/science_articles_blogs_part2.xml",
       "raw_github_url": "https://raw.githubusercontent.com/Oht8wooWi8yait9n/science-nasa-gov/main/sitemaps/science_articles_blogs_part2.xml",
-      "url_count": 7342,
-      "lastmod": "2026-12-16"
+      "url_count": 7345,
+      "lastmod": "2026-12-18"
     },
     {
       "bucket": "earth",
@@ -73,8 +73,8 @@
       "rel_path": "sitemaps/science_earth_part1.xml",
       "gh_pages_url": "https://oht8woowi8yait9n.github.io/science-nasa-gov/sitemaps/science_earth_part1.xml",
       "raw_github_url": "https://raw.githubusercontent.com/Oht8wooWi8yait9n/science-nasa-gov/main/sitemaps/science_earth_part1.xml",
-      "url_count": 8324,
-      "lastmod": "2026-12-16"
+      "url_count": 8325,
+      "lastmod": "2026-12-17"
     },
     {
       "bucket": "earth",
@@ -84,8 +84,8 @@
       "rel_path": "sitemaps/science_earth_part2.xml",
       "gh_pages_url": "https://oht8woowi8yait9n.github.io/science-nasa-gov/sitemaps/science_earth_part2.xml",
       "raw_github_url": "https://raw.githubusercontent.com/Oht8wooWi8yait9n/science-nasa-gov/main/sitemaps/science_earth_part2.xml",
-      "url_count": 8450,
-      "lastmod": "2026-12-16"
+      "url_count": 8451,
+      "lastmod": "2026-12-18"
     },
     {
       "bucket": "exoplanets",
@@ -95,8 +95,8 @@
       "rel_path": "sitemaps/science_exoplanets.xml",
       "gh_pages_url": "https://oht8woowi8yait9n.github.io/science-nasa-gov/sitemaps/science_exoplanets.xml",
       "raw_github_url": "https://raw.githubusercontent.com/Oht8wooWi8yait9n/science-nasa-gov/main/sitemaps/science_exoplanets.xml",
-      "url_count": 6477,
-      "lastmod": "2026-12-12"
+      "url_count": 6488,
+      "lastmod": "2026-12-18"
     },
     {
       "bucket": "resources",
@@ -128,8 +128,8 @@
       "rel_path": "sitemaps/science_svs_part1.xml",
       "gh_pages_url": "https://oht8woowi8yait9n.github.io/science-nasa-gov/sitemaps/science_svs_part1.xml",
       "raw_github_url": "https://raw.githubusercontent.com/Oht8wooWi8yait9n/science-nasa-gov/main/sitemaps/science_svs_part1.xml",
-      "url_count": 5183,
-      "lastmod": "2026-12-16"
+      "url_count": 5184,
+      "lastmod": "2026-12-19"
     },
     {
       "bucket": "svs",
@@ -139,8 +139,8 @@
       "rel_path": "sitemaps/science_svs_part2.xml",
       "gh_pages_url": "https://oht8woowi8yait9n.github.io/science-nasa-gov/sitemaps/science_svs_part2.xml",
       "raw_github_url": "https://raw.githubusercontent.com/Oht8wooWi8yait9n/science-nasa-gov/main/sitemaps/science_svs_part2.xml",
-      "url_count": 5137,
-      "lastmod": "2026-12-16"
+      "url_count": 5136,
+      "lastmod": "2026-12-18"
     },
     {
       "bucket": "photojournal",
@@ -194,8 +194,8 @@
       "rel_path": "sitemaps/science_images_assets_part1.xml",
       "gh_pages_url": "https://oht8woowi8yait9n.github.io/science-nasa-gov/sitemaps/science_images_assets_part1.xml",
       "raw_github_url": "https://raw.githubusercontent.com/Oht8wooWi8yait9n/science-nasa-gov/main/sitemaps/science_images_assets_part1.xml",
-      "url_count": 6033,
-      "lastmod": "2026-12-17"
+      "url_count": 6035,
+      "lastmod": "2026-12-18"
     },
     {
       "bucket": "images_assets",
@@ -205,8 +205,8 @@
       "rel_path": "sitemaps/science_images_assets_part2.xml",
       "gh_pages_url": "https://oht8woowi8yait9n.github.io/science-nasa-gov/sitemaps/science_images_assets_part2.xml",
       "raw_github_url": "https://raw.githubusercontent.com/Oht8wooWi8yait9n/science-nasa-gov/main/sitemaps/science_images_assets_part2.xml",
-      "url_count": 5957,
-      "lastmod": "2026-12-15"
+      "url_count": 5959,
+      "lastmod": "2026-12-18"
     },
     {
       "bucket": "images_assets",
@@ -216,8 +216,8 @@
       "rel_path": "sitemaps/science_images_assets_part3.xml",
       "gh_pages_url": "https://oht8woowi8yait9n.github.io/science-nasa-gov/sitemaps/science_images_assets_part3.xml",
       "raw_github_url": "https://raw.githubusercontent.com/Oht8wooWi8yait9n/science-nasa-gov/main/sitemaps/science_images_assets_part3.xml",
-      "url_count": 5850,
-      "lastmod": "2026-12-15"
+      "url_count": 5851,
+      "lastmod": "2026-12-18"
     }
   ]
 }
