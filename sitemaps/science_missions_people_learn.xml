@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
-  <url><loc>https://science.nasa.gov/</loc><lastmod>2026-12-18</lastmod></url>
+  <url><loc>https://science.nasa.gov/</loc><lastmod>2026-12-24</lastmod></url>
   <url><loc>https://science.nasa.gov/accessibility-statement/</loc><lastmod>2023-06-12</lastmod></url>
   <url><loc>https://science.nasa.gov/artemis-ii-science/</loc><lastmod>2026-04-01</lastmod></url>
   <url><loc>https://science.nasa.gov/europa-clipper-homepage/</loc><lastmod>2024-10-14</lastmod></url>
@@ -891,7 +891,7 @@
   <url><loc>https://science.nasa.gov/mission/discover-aq/stories/</loc><lastmod>2023-10-04</lastmod></url>
   <url><loc>https://science.nasa.gov/mission/dragonfly/</loc><lastmod>2026-11-24</lastmod></url>
   <url><loc>https://science.nasa.gov/mission/dragonfly/dragonfly-news/</loc><lastmod>2026-03-04</lastmod></url>
-  <url><loc>https://science.nasa.gov/mission/dragonfly/multimedia/</loc><lastmod>2026-11-24</lastmod></url>
+  <url><loc>https://science.nasa.gov/mission/dragonfly/multimedia/</loc><lastmod>2026-12-21</lastmod></url>
   <url><loc>https://science.nasa.gov/mission/dragonfly/science/</loc><lastmod>2026-10-19</lastmod></url>
   <url><loc>https://science.nasa.gov/mission/dragonfly/spacecraft-and-instruments/</loc><lastmod>2026-10-19</lastmod></url>
   <url><loc>https://science.nasa.gov/mission/dscovr/</loc><lastmod>2026-12-01</lastmod></url>
@@ -1089,8 +1089,8 @@
   <url><loc>https://science.nasa.gov/mission/hitomi/stories/</loc><lastmod>2023-08-04</lastmod></url>
   <url><loc>https://science.nasa.gov/mission/hs3/</loc><lastmod>2026-08-19</lastmod></url>
   <url><loc>https://science.nasa.gov/mission/hs3/stories/</loc><lastmod>2023-08-04</lastmod></url>
-  <url><loc>https://science.nasa.gov/mission/hubble/</loc><lastmod>2026-12-16</lastmod></url>
-  <url><loc>https://science.nasa.gov/mission/hubble/hubble-news/</loc><lastmod>2026-11-02</lastmod></url>
+  <url><loc>https://science.nasa.gov/mission/hubble/</loc><lastmod>2026-12-24</lastmod></url>
+  <url><loc>https://science.nasa.gov/mission/hubble/hubble-news/</loc><lastmod>2026-12-24</lastmod></url>
   <url><loc>https://science.nasa.gov/mission/hubble/hubble-news/hubble-media-resources/</loc><lastmod>2026-08-24</lastmod></url>
   <url><loc>https://science.nasa.gov/mission/hubble/hubble-news/hubble-social-media/</loc><lastmod>2026-07-12</lastmod></url>
   <url><loc>https://science.nasa.gov/mission/hubble/hubble-news/hubble-social-media/35-years-of-hubble-images/</loc><lastmod>2026-06-01</lastmod></url>
@@ -1101,10 +1101,10 @@
   <url><loc>https://science.nasa.gov/mission/hubble/hubble-news/hubble-social-media/celebrating-servicing-mission-4/</loc><lastmod>2025-04-17</lastmod></url>
   <url><loc>https://science.nasa.gov/mission/hubble/hubble-news/hubble-social-media/fourth-of-july-through-hubbles-eyes/</loc><lastmod>2026-07-03</lastmod></url>
   <url><loc>https://science.nasa.gov/mission/hubble/hubble-news/hubble-social-media/hubble-celebrates-nations-250th-birthday/</loc><lastmod>2026-11-13</lastmod></url>
-  <url><loc>https://science.nasa.gov/mission/hubble/hubble-news/hubble-social-media/hubble-sxsw-2025/</loc><lastmod>2025-03-20</lastmod></url>
-  <url><loc>https://science.nasa.gov/mission/hubble/hubble-news/hubble-social-media/hubbles-cosmic-collisions/</loc><lastmod>2024-02-16</lastmod></url>
+  <url><loc>https://science.nasa.gov/mission/hubble/hubble-news/hubble-social-media/hubble-sxsw-2025/</loc><lastmod>2026-12-23</lastmod></url>
+  <url><loc>https://science.nasa.gov/mission/hubble/hubble-news/hubble-social-media/hubbles-cosmic-collisions/</loc><lastmod>2026-12-23</lastmod></url>
   <url><loc>https://science.nasa.gov/mission/hubble/hubble-news/hubble-social-media/hubbles-galaxies-galore/</loc><lastmod>2025-04-17</lastmod></url>
-  <url><loc>https://science.nasa.gov/mission/hubble/hubble-news/hubble-social-media/hubbles-galaxy-week/</loc><lastmod>2024-02-16</lastmod></url>
+  <url><loc>https://science.nasa.gov/mission/hubble/hubble-news/hubble-social-media/hubbles-galaxy-week/</loc><lastmod>2026-12-23</lastmod></url>
   <url><loc>https://science.nasa.gov/mission/hubble/hubble-news/hubble-social-media/hubbles-messier-marathon-2026/</loc><lastmod>2026-06-16</lastmod></url>
   <url><loc>https://science.nasa.gov/mission/hubble/hubble-news/hubble-social-media/hubbles-nebula-november/</loc><lastmod>2024-02-16</lastmod></url>
   <url><loc>https://science.nasa.gov/mission/hubble/hubble-news/hubble-social-media/hubbles-starry-sights/</loc><lastmod>2025-04-17</lastmod></url>
@@ -1198,6 +1198,7 @@
   <url><loc>https://science.nasa.gov/mission/hubble/observatory/missions-to-hubble/servicing-mission-4/servicing-mission-4-instruments/</loc><lastmod>2023-10-04</lastmod></url>
   <url><loc>https://science.nasa.gov/mission/hubble/observatory/missions-to-hubble/servicing-mission-4/servicing-mission-4-spacewalk-timeline/</loc><lastmod>2023-10-04</lastmod></url>
   <url><loc>https://science.nasa.gov/mission/hubble/observatory/science-operations/</loc><lastmod>2026-11-30</lastmod></url>
+  <url><loc>https://science.nasa.gov/mission/hubble/overview/</loc><lastmod>2026-12-23</lastmod></url>
   <url><loc>https://science.nasa.gov/mission/hubble/overview/about-hubble/</loc><lastmod>2026-09-11</lastmod></url>
   <url><loc>https://science.nasa.gov/mission/hubble/overview/at-the-museum/</loc><lastmod>2026-10-26</lastmod></url>
   <url><loc>https://science.nasa.gov/mission/hubble/overview/at-the-museum/exhibit-assembly/</loc><lastmod>2023-10-04</lastmod></url>
@@ -1208,7 +1209,7 @@
   <url><loc>https://science.nasa.gov/mission/hubble/overview/faqs/</loc><lastmod>2026-06-15</lastmod></url>
   <url><loc>https://science.nasa.gov/mission/hubble/overview/hubble-by-the-numbers/</loc><lastmod>2026-11-16</lastmod></url>
   <url><loc>https://science.nasa.gov/mission/hubble/overview/hubble-timeline/</loc><lastmod>2026-07-17</lastmod></url>
-  <url><loc>https://science.nasa.gov/mission/hubble/overview/hubble-timeline/hubble-history-timeline-full-text/</loc><lastmod>2025-06-13</lastmod></url>
+  <url><loc>https://science.nasa.gov/mission/hubble/overview/hubble-timeline/hubble-history-timeline-full-text/</loc><lastmod>2026-12-23</lastmod></url>
   <url><loc>https://science.nasa.gov/mission/hubble/overview/hubble-timeline/hubble-science-timeline-full-text/</loc><lastmod>2026-12-17</lastmod></url>
   <url><loc>https://science.nasa.gov/mission/hubble/overview/hubble-timeline/hubble-servicing-missions-timeline-full-text/</loc><lastmod>2025-04-17</lastmod></url>
   <url><loc>https://science.nasa.gov/mission/hubble/overview/hubbles-30th-anniversary/</loc><lastmod>2024-06-25</lastmod></url>
@@ -1398,7 +1399,7 @@
   <url><loc>https://science.nasa.gov/mission/hubble/science/explore-the-night-sky/hubble-messier-catalog/messier-95/</loc><lastmod>2026-08-21</lastmod></url>
   <url><loc>https://science.nasa.gov/mission/hubble/science/explore-the-night-sky/hubble-messier-catalog/messier-96/</loc><lastmod>2026-08-21</lastmod></url>
   <url><loc>https://science.nasa.gov/mission/hubble/science/explore-the-night-sky/hubble-messier-catalog/messier-98/</loc><lastmod>2026-02-18</lastmod></url>
-  <url><loc>https://science.nasa.gov/mission/hubble/science/explore-the-night-sky/hubble-messier-catalog/messier-99/</loc><lastmod>2024-08-25</lastmod></url>
+  <url><loc>https://science.nasa.gov/mission/hubble/science/explore-the-night-sky/hubble-messier-catalog/messier-99/</loc><lastmod>2026-12-22</lastmod></url>
   <url><loc>https://science.nasa.gov/mission/hubble/science/explore-the-night-sky/hubbles-night-sky-challenge-april/</loc><lastmod>2026-01-05</lastmod></url>
   <url><loc>https://science.nasa.gov/mission/hubble/science/explore-the-night-sky/hubbles-night-sky-challenge-august/</loc><lastmod>2026-01-05</lastmod></url>
   <url><loc>https://science.nasa.gov/mission/hubble/science/explore-the-night-sky/hubbles-night-sky-challenge-december/</loc><lastmod>2026-01-05</lastmod></url>
@@ -1447,9 +1448,9 @@
   <url><loc>https://science.nasa.gov/mission/hubble/science/science-highlights/tracing-the-growth-of-galaxies/</loc><lastmod>2026-11-16</lastmod></url>
   <url><loc>https://science.nasa.gov/mission/hubble/science/science-highlights/tracking-evolution-in-the-asteroid-belt/</loc><lastmod>2025-04-09</lastmod></url>
   <url><loc>https://science.nasa.gov/mission/hubble/science/science-highlights/uncovering-icy-objects-in-the-kuiper-belt/</loc><lastmod>2025-04-09</lastmod></url>
-  <url><loc>https://science.nasa.gov/mission/hubble/science/science-themes/</loc><lastmod>2026-06-15</lastmod></url>
+  <url><loc>https://science.nasa.gov/mission/hubble/science/science-themes/</loc><lastmod>2026-12-23</lastmod></url>
   <url><loc>https://science.nasa.gov/mission/hubble/science/science-themes/hubble-ullyses/</loc><lastmod>2025-08-06</lastmod></url>
-  <url><loc>https://science.nasa.gov/mission/hubble/science/si-hubble-science/</loc><lastmod>2026-10-14</lastmod></url>
+  <url><loc>https://science.nasa.gov/mission/hubble/science/si-hubble-science/</loc><lastmod>2026-12-23</lastmod></url>
   <url><loc>https://science.nasa.gov/mission/hubble/science/universe-uncovered/</loc><lastmod>2025-01-30</lastmod></url>
   <url><loc>https://science.nasa.gov/mission/hubble/science/universe-uncovered/hubble-black-holes/</loc><lastmod>2025-07-23</lastmod></url>
   <url><loc>https://science.nasa.gov/mission/hubble/science/universe-uncovered/hubble-deep-fields/</loc><lastmod>2026-06-15</lastmod></url>
@@ -1470,8 +1471,8 @@
   <url><loc>https://science.nasa.gov/mission/icecube/</loc><lastmod>2025-09-12</lastmod></url>
   <url><loc>https://science.nasa.gov/mission/icesat-2/</loc><lastmod>2026-08-12</lastmod></url>
   <url><loc>https://science.nasa.gov/mission/icesat-2/stories/</loc><lastmod>2023-08-04</lastmod></url>
-  <url><loc>https://science.nasa.gov/mission/icesat/</loc><lastmod>2026-09-23</lastmod></url>
-  <url><loc>https://science.nasa.gov/mission/icesat/stories/</loc><lastmod>2023-08-04</lastmod></url>
+  <url><loc>https://science.nasa.gov/mission/icesat/</loc><lastmod>2026-12-21</lastmod></url>
+  <url><loc>https://science.nasa.gov/mission/icesat/stories/</loc><lastmod>2026-12-21</lastmod></url>
   <url><loc>https://science.nasa.gov/mission/icon/</loc><lastmod>2026-08-17</lastmod></url>
   <url><loc>https://science.nasa.gov/mission/icon/stories/</loc><lastmod>2026-09-15</lastmod></url>
   <url><loc>https://science.nasa.gov/mission/ieh-3/</loc><lastmod>2023-08-11</lastmod></url>
@@ -1563,7 +1564,7 @@
   <url><loc>https://science.nasa.gov/mission/landsat-9/</loc><lastmod>2026-09-17</lastmod></url>
   <url><loc>https://science.nasa.gov/mission/landsat-9/mission-details/</loc><lastmod>2026-10-26</lastmod></url>
   <url><loc>https://science.nasa.gov/mission/landsat-9/stories/</loc><lastmod>2023-08-06</lastmod></url>
-  <url><loc>https://science.nasa.gov/mission/landsat/</loc><lastmod>2026-11-19</lastmod></url>
+  <url><loc>https://science.nasa.gov/mission/landsat/</loc><lastmod>2026-12-21</lastmod></url>
   <url><loc>https://science.nasa.gov/mission/landsat/about/</loc><lastmod>2026-10-14</lastmod></url>
   <url><loc>https://science.nasa.gov/mission/landsat/benefits/</loc><lastmod>2026-07-17</lastmod></url>
   <url><loc>https://science.nasa.gov/mission/landsat/benefits/agriculture-food-security/</loc><lastmod>2026-10-07</lastmod></url>
@@ -1581,17 +1582,19 @@
   <url><loc>https://science.nasa.gov/mission/landsat/data-overview/</loc><lastmod>2026-10-13</lastmod></url>
   <url><loc>https://science.nasa.gov/mission/landsat/eric-vermote-landsat-science-team-member-wins-pecora-award/</loc><lastmod>2026-08-31</lastmod></url>
   <url><loc>https://science.nasa.gov/mission/landsat/etm-plus/</loc><lastmod>2025-12-02</lastmod></url>
+  <url><loc>https://science.nasa.gov/mission/landsat/filling-the-northern-forest-gap-satellites-reveal-boreal-biomass/</loc><lastmod>2026-12-21</lastmod></url>
   <url><loc>https://science.nasa.gov/mission/landsat/hls-vegetation-indices/</loc><lastmod>2026-10-02</lastmod></url>
   <url><loc>https://science.nasa.gov/mission/landsat/landsat-images/</loc><lastmod>2025-11-21</lastmod></url>
   <url><loc>https://science.nasa.gov/mission/landsat/landsat-qas/</loc><lastmod>2025-12-02</lastmod></url>
+  <url><loc>https://science.nasa.gov/mission/landsat/landsat-science-at-agu26/</loc><lastmod>2026-12-21</lastmod></url>
   <url><loc>https://science.nasa.gov/mission/landsat/mss/</loc><lastmod>2025-12-02</lastmod></url>
   <url><loc>https://science.nasa.gov/mission/landsat/multimedia/</loc><lastmod>2026-09-17</lastmod></url>
-  <url><loc>https://science.nasa.gov/mission/landsat/news/</loc><lastmod>2026-11-19</lastmod></url>
+  <url><loc>https://science.nasa.gov/mission/landsat/news/</loc><lastmod>2026-12-21</lastmod></url>
   <url><loc>https://science.nasa.gov/mission/landsat/news/a-city-doesnt-grow-at-one-speed/</loc><lastmod>2026-11-05</lastmod></url>
   <url><loc>https://science.nasa.gov/mission/landsat/news/in-pursuit-of-precision-remembering-john-barker/</loc><lastmod>2026-08-06</lastmod></url>
   <url><loc>https://science.nasa.gov/mission/landsat/news/mission-success-celebrating-landsat-9s-five-year-design-life-milestone/</loc><lastmod>2026-10-09</lastmod></url>
   <url><loc>https://science.nasa.gov/mission/landsat/news/moving-marshes-in-the-puget-sound/</loc><lastmod>2026-07-29</lastmod></url>
-  <url><loc>https://science.nasa.gov/mission/landsat/news/satellites-reveal-the-thirst-of-fields-and-forests/</loc><lastmod>2026-11-20</lastmod></url>
+  <url><loc>https://science.nasa.gov/mission/landsat/news/satellites-reveal-the-thirst-of-fields-and-forests/</loc><lastmod>2026-12-21</lastmod></url>
   <url><loc>https://science.nasa.gov/mission/landsat/newsletter/</loc><lastmod>2026-12-09</lastmod></url>
   <url><loc>https://science.nasa.gov/mission/landsat/oli/</loc><lastmod>2025-12-19</lastmod></url>
   <url><loc>https://science.nasa.gov/mission/landsat/open-data/</loc><lastmod>2025-11-25</lastmod></url>
@@ -1774,7 +1777,7 @@
   <url><loc>https://science.nasa.gov/mission/mars-sample-return/stories/</loc><lastmod>2024-07-15</lastmod></url>
   <url><loc>https://science.nasa.gov/mission/maven/</loc><lastmod>2026-12-10</lastmod></url>
   <url><loc>https://science.nasa.gov/mission/maven/stories/</loc><lastmod>2026-06-05</lastmod></url>
-  <url><loc>https://science.nasa.gov/mission/mer-opportunity/</loc><lastmod>2026-10-12</lastmod></url>
+  <url><loc>https://science.nasa.gov/mission/mer-opportunity/</loc><lastmod>2026-12-23</lastmod></url>
   <url><loc>https://science.nasa.gov/mission/mer-spirit/</loc><lastmod>2024-12-19</lastmod></url>
   <url><loc>https://science.nasa.gov/mission/messenger/</loc><lastmod>2025-08-26</lastmod></url>
   <url><loc>https://science.nasa.gov/mission/messenger/stories/</loc><lastmod>2024-11-03</lastmod></url>
@@ -1793,7 +1796,7 @@
   <url><loc>https://science.nasa.gov/mission/moms/</loc><lastmod>2026-08-21</lastmod></url>
   <url><loc>https://science.nasa.gov/mission/mos/</loc><lastmod>2026-08-21</lastmod></url>
   <url><loc>https://science.nasa.gov/mission/mos/stories/</loc><lastmod>2024-04-30</lastmod></url>
-  <url><loc>https://science.nasa.gov/mission/msl-curiosity/</loc><lastmod>2026-12-09</lastmod></url>
+  <url><loc>https://science.nasa.gov/mission/msl-curiosity/</loc><lastmod>2026-12-23</lastmod></url>
   <url><loc>https://science.nasa.gov/mission/msl-curiosity/location-map/</loc><lastmod>2026-06-22</lastmod></url>
   <url><loc>https://science.nasa.gov/mission/msl-curiosity/science-highlights/</loc><lastmod>2026-12-09</lastmod></url>
   <url><loc>https://science.nasa.gov/mission/msl-curiosity/science-instruments/</loc><lastmod>2025-04-07</lastmod></url>
@@ -1881,7 +1884,7 @@
   <url><loc>https://science.nasa.gov/mission/oco-3/stories/</loc><lastmod>2026-08-24</lastmod></url>
   <url><loc>https://science.nasa.gov/mission/oco/</loc><lastmod>2026-08-21</lastmod></url>
   <url><loc>https://science.nasa.gov/mission/oco/stories/</loc><lastmod>2023-08-17</lastmod></url>
-  <url><loc>https://science.nasa.gov/mission/odyssey/</loc><lastmod>2026-12-18</lastmod></url>
+  <url><loc>https://science.nasa.gov/mission/odyssey/</loc><lastmod>2026-12-23</lastmod></url>
   <url><loc>https://science.nasa.gov/mission/odyssey/odyssey-celebrates-25-years/</loc><lastmod>2026-12-08</lastmod></url>
   <url><loc>https://science.nasa.gov/mission/odyssey/science-highlights/</loc><lastmod>2026-04-10</lastmod></url>
   <url><loc>https://science.nasa.gov/mission/odyssey/science-instruments/</loc><lastmod>2026-12-09</lastmod></url>
@@ -1897,7 +1900,7 @@
   <url><loc>https://science.nasa.gov/mission/oracles/stories/</loc><lastmod>2023-08-12</lastmod></url>
   <url><loc>https://science.nasa.gov/mission/orfeus-spas-2/</loc><lastmod>2023-08-12</lastmod></url>
   <url><loc>https://science.nasa.gov/mission/orfeus-spas-2/stories/</loc><lastmod>2023-08-12</lastmod></url>
-  <url><loc>https://science.nasa.gov/mission/osiris-apex/</loc><lastmod>2026-12-16</lastmod></url>
+  <url><loc>https://science.nasa.gov/mission/osiris-apex/</loc><lastmod>2026-12-22</lastmod></url>
   <url><loc>https://science.nasa.gov/mission/osiris-rex/</loc><lastmod>2026-09-30</lastmod></url>
   <url><loc>https://science.nasa.gov/mission/osiris-rex/in-depth/</loc><lastmod>2024-11-02</lastmod></url>
   <url><loc>https://science.nasa.gov/mission/osiris-rex/latest-stories/</loc><lastmod>2024-05-02</lastmod></url>
@@ -2090,7 +2093,7 @@
   <url><loc>https://science.nasa.gov/mission/roman-space-telescope/maximizing-the-lessons-to-be-learned-from-the-roman-coronagraph/</loc><lastmod>2026-02-05</lastmod></url>
   <url><loc>https://science.nasa.gov/mission/roman-space-telescope/microlensing/</loc><lastmod>2026-07-21</lastmod></url>
   <url><loc>https://science.nasa.gov/mission/roman-space-telescope/modeling-simulation-and-data-analysis-software-development-for-the-roman-coronagraph-instrument/</loc><lastmod>2026-02-05</lastmod></url>
-  <url><loc>https://science.nasa.gov/mission/roman-space-telescope/news/</loc><lastmod>2026-12-07</lastmod></url>
+  <url><loc>https://science.nasa.gov/mission/roman-space-telescope/news/</loc><lastmod>2026-12-24</lastmod></url>
   <url><loc>https://science.nasa.gov/mission/roman-space-telescope/observatory-microlensing-and-binary-self-lensing-with-roman-and-with-rubin/</loc><lastmod>2026-02-10</lastmod></url>
   <url><loc>https://science.nasa.gov/mission/roman-space-telescope/observatory-technical/</loc><lastmod>2026-06-25</lastmod></url>
   <url><loc>https://science.nasa.gov/mission/roman-space-telescope/oss/</loc><lastmod>2026-08-17</lastmod></url>
@@ -2366,7 +2369,7 @@
   <url><loc>https://science.nasa.gov/mission/viper/science-and-exploration/</loc><lastmod>2023-09-22</lastmod></url>
   <url><loc>https://science.nasa.gov/mission/viper/stories/</loc><lastmod>2023-10-05</lastmod></url>
   <url><loc>https://science.nasa.gov/mission/viper/team/</loc><lastmod>2023-09-22</lastmod></url>
-  <url><loc>https://science.nasa.gov/mission/voyager/</loc><lastmod>2026-12-11</lastmod></url>
+  <url><loc>https://science.nasa.gov/mission/voyager/</loc><lastmod>2026-12-23</lastmod></url>
   <url><loc>https://science.nasa.gov/mission/voyager/bibliography/</loc><lastmod>2025-04-07</lastmod></url>
   <url><loc>https://science.nasa.gov/mission/voyager/did-you-know/</loc><lastmod>2025-04-07</lastmod></url>
   <url><loc>https://science.nasa.gov/mission/voyager/downloads/</loc><lastmod>2026-11-19</lastmod></url>
@@ -2394,7 +2397,7 @@
   <url><loc>https://science.nasa.gov/mission/voyager/spacecraft/</loc><lastmod>2026-11-16</lastmod></url>
   <url><loc>https://science.nasa.gov/mission/voyager/timeline/</loc><lastmod>2025-04-07</lastmod></url>
   <url><loc>https://science.nasa.gov/mission/voyager/videos/</loc><lastmod>2025-04-07</lastmod></url>
-  <url><loc>https://science.nasa.gov/mission/voyager/voyager-1/</loc><lastmod>2026-12-11</lastmod></url>
+  <url><loc>https://science.nasa.gov/mission/voyager/voyager-1/</loc><lastmod>2026-12-23</lastmod></url>
   <url><loc>https://science.nasa.gov/mission/voyager/voyager-1/shine-bright-for-voyagers-light-day/</loc><lastmod>2026-11-19</lastmod></url>
   <url><loc>https://science.nasa.gov/mission/voyager/voyager-1/stories/</loc><lastmod>2023-09-25</lastmod></url>
   <url><loc>https://science.nasa.gov/mission/voyager/voyager-1/voyager-1-what-is-a-light-day/</loc><lastmod>2026-11-24</lastmod></url>
@@ -2405,7 +2408,7 @@
   <url><loc>https://science.nasa.gov/mission/voyager/voyager-golden-record-overview/</loc><lastmod>2025-04-07</lastmod></url>
   <url><loc>https://science.nasa.gov/mission/voyager/voyager-stories/</loc><lastmod>2026-11-19</lastmod></url>
   <url><loc>https://science.nasa.gov/mission/voyager/where-are-voyager-1-and-voyager-2-now/</loc><lastmod>2026-11-24</lastmod></url>
-  <url><loc>https://science.nasa.gov/mission/webb/</loc><lastmod>2026-12-18</lastmod></url>
+  <url><loc>https://science.nasa.gov/mission/webb/</loc><lastmod>2026-12-23</lastmod></url>
   <url><loc>https://science.nasa.gov/mission/webb/about-overview/</loc><lastmod>2024-08-22</lastmod></url>
   <url><loc>https://science.nasa.gov/mission/webb/big-bang-q-and-a/</loc><lastmod>2026-02-20</lastmod></url>
   <url><loc>https://science.nasa.gov/mission/webb/build-a-model-of-webb/</loc><lastmod>2026-03-25</lastmod></url>
@@ -2416,12 +2419,12 @@
   <url><loc>https://science.nasa.gov/mission/webb/downloadable-backgrounds/</loc><lastmod>2025-12-17</lastmod></url>
   <url><loc>https://science.nasa.gov/mission/webb/early-universe/</loc><lastmod>2026-11-16</lastmod></url>
   <url><loc>https://science.nasa.gov/mission/webb/fact-sheet/</loc><lastmod>2026-11-20</lastmod></url>
-  <url><loc>https://science.nasa.gov/mission/webb/faqs-full/</loc><lastmod>2024-08-22</lastmod></url>
+  <url><loc>https://science.nasa.gov/mission/webb/faqs-full/</loc><lastmod>2026-12-23</lastmod></url>
   <url><loc>https://science.nasa.gov/mission/webb/fine-guidance-sensor-near-infrared-imager-and-slitless-spectrograph-fgs-niriss/</loc><lastmod>2025-06-02</lastmod></url>
   <url><loc>https://science.nasa.gov/mission/webb/for-educators/</loc><lastmod>2026-12-01</lastmod></url>
   <url><loc>https://science.nasa.gov/mission/webb/for-fun/</loc><lastmod>2026-11-09</lastmod></url>
   <url><loc>https://science.nasa.gov/mission/webb/for-scientists/</loc><lastmod>2024-08-21</lastmod></url>
-  <url><loc>https://science.nasa.gov/mission/webb/for-the-media/</loc><lastmod>2026-03-24</lastmod></url>
+  <url><loc>https://science.nasa.gov/mission/webb/for-the-media/</loc><lastmod>2026-12-23</lastmod></url>
   <url><loc>https://science.nasa.gov/mission/webb/galaxies-over-time/</loc><lastmod>2026-11-16</lastmod></url>
   <url><loc>https://science.nasa.gov/mission/webb/game-build-it-yourself/</loc><lastmod>2025-12-17</lastmod></url>
   <url><loc>https://science.nasa.gov/mission/webb/game-scope-it-out/</loc><lastmod>2025-12-17</lastmod></url>
@@ -2432,7 +2435,7 @@
   <url><loc>https://science.nasa.gov/mission/webb/jwstart/</loc><lastmod>2025-12-17</lastmod></url>
   <url><loc>https://science.nasa.gov/mission/webb/key-facts-international/</loc><lastmod>2025-12-17</lastmod></url>
   <url><loc>https://science.nasa.gov/mission/webb/latestnews/</loc><lastmod>2026-11-16</lastmod></url>
-  <url><loc>https://science.nasa.gov/mission/webb/launch/</loc><lastmod>2024-08-22</lastmod></url>
+  <url><loc>https://science.nasa.gov/mission/webb/launch/</loc><lastmod>2026-12-21</lastmod></url>
   <url><loc>https://science.nasa.gov/mission/webb/microshutters/</loc><lastmod>2025-06-17</lastmod></url>
   <url><loc>https://science.nasa.gov/mission/webb/mid-infrared-instrument-miri/</loc><lastmod>2025-06-02</lastmod></url>
   <url><loc>https://science.nasa.gov/mission/webb/multimedia/</loc><lastmod>2026-02-10</lastmod></url>
@@ -2496,7 +2499,7 @@
   <url><loc>https://science.nasa.gov/mission/webb/webb-paper-snowflake/</loc><lastmod>2025-12-17</lastmod></url>
   <url><loc>https://science.nasa.gov/mission/webb/webb-people-bios/</loc><lastmod>2026-11-18</lastmod></url>
   <url><loc>https://science.nasa.gov/mission/webb/webb-podcasts/</loc><lastmod>2026-12-03</lastmod></url>
-  <url><loc>https://science.nasa.gov/mission/webb/webb-posters-and-printables/</loc><lastmod>2026-09-25</lastmod></url>
+  <url><loc>https://science.nasa.gov/mission/webb/webb-posters-and-printables/</loc><lastmod>2026-12-21</lastmod></url>
   <url><loc>https://science.nasa.gov/mission/webb/webb-team/</loc><lastmod>2026-09-01</lastmod></url>
   <url><loc>https://science.nasa.gov/mission/webb/webb-telescope-awards/</loc><lastmod>2026-06-03</lastmod></url>
   <url><loc>https://science.nasa.gov/mission/webb/webb-videos/</loc><lastmod>2026-11-09</lastmod></url>
@@ -2706,7 +2709,7 @@
   <url><loc>https://science.nasa.gov/people/dr-carolyn-mercer/</loc><lastmod>2023-08-16</lastmod></url>
   <url><loc>https://science.nasa.gov/people/dr-charles-webb/</loc><lastmod>2026-03-13</lastmod></url>
   <url><loc>https://science.nasa.gov/people/dr-craig-kundrot/</loc><lastmod>2024-11-05</lastmod></url>
-  <url><loc>https://science.nasa.gov/people/dr-daniel-evans/</loc><lastmod>2026-11-04</lastmod></url>
+  <url><loc>https://science.nasa.gov/people/dr-daniel-evans/</loc><lastmod>2026-12-22</lastmod></url>
   <url><loc>https://science.nasa.gov/people/dr-david-burns/</loc><lastmod>2023-07-28</lastmod></url>
   <url><loc>https://science.nasa.gov/people/dr-delia-santiago-materese/</loc><lastmod>2026-09-04</lastmod></url>
   <url><loc>https://science.nasa.gov/people/dr-dominic-benford/</loc><lastmod>2026-03-03</lastmod></url>
@@ -3384,6 +3387,7 @@
   <url><loc>https://science.nasa.gov/sciact-team/stem-enhancement-in-earth-science/</loc><lastmod>2026-01-06</lastmod></url>
   <url><loc>https://science.nasa.gov/sciact-team/student-airborne-science-activation/</loc><lastmod>2025-02-28</lastmod></url>
   <url><loc>https://science.nasa.gov/sciact-team/sungrazer-2-0/</loc><lastmod>2026-12-17</lastmod></url>
+  <url><loc>https://science.nasa.gov/sciact-team/telescopes-for-all/</loc><lastmod>2026-12-23</lastmod></url>
   <url><loc>https://science.nasa.gov/sciact-team/universe-of-learning/</loc><lastmod>2023-09-27</lastmod></url>
   <url><loc>https://science.nasa.gov/sciact-team/wgbh/</loc><lastmod>2023-09-27</lastmod></url>
   <url><loc>https://science.nasa.gov/stories/</loc><lastmod>2023-07-25</lastmod></url>
